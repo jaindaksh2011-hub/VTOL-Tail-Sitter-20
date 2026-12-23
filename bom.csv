@@ -1,0 +1,13 @@
+Category,Item,Quantity,Notes
+Airframe,PETG or PLA Filament,1 Roll,For high-stress parts like motor mounts
+Airframe,LW-PLA Filament,1 Roll,For outer wing shells
+Electronics,2207 or 2306 Brushless Motors,2,One for each wing
+Electronics,7-inch Bi-blade Propellers,1 Set,Need CW and CCW rotation
+Electronics,Flight Controller (Pixhawk or Matek),1,Handles VTOL mixing
+Electronics,Electronic Speed Controllers (ESCs),2,Appropriately rated for your motors
+Electronics,ExpressLRS (ELRS) Nano Receiver,1,For radio control
+Electronics,4S 1500mAh LiPo Battery,1,Main power; fits in nose for CG
+Electronics,Micro Servos (9g or 12g metal gear),2,For the rear elevons
+Electronics,GPS Module,1,Helps with CG and flight modes
+Hardware,6mm or 8mm Carbon Fiber Tube,1,At least 20 inches long for the main spar
+Hardware,CA Glue (Superglue) & Accelerator,1,For assembling the 3D printed parts
